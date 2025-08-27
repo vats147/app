@@ -329,7 +329,7 @@ function App() {
                     <div className="grid gap-2">
                       <Label htmlFor="category">Category</Label>
                       <Select 
-                        value={newProduct.category}
+                        value={newProduct.category || undefined}
                         onValueChange={(value) => setNewProduct({...newProduct, category: value})}
                       >
                         <SelectTrigger>
